@@ -12,4 +12,4 @@ tech:
   - Pygame
 ---
 
-Library for simulation and visualization of any cellular automata.
+Library to simulate and visualize cellular automata (NumPy, Pygame).

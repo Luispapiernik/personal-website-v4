@@ -11,4 +11,4 @@ tech:
   - PIL
 ---
 
-A solution that allows you to generate multiples fractals in an efficient way.
+A parallel fractal generator that uses multiprocessing to render multiple fractals efficiently.

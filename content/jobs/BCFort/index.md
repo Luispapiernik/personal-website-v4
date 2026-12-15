@@ -1,16 +1,13 @@
 ---
 date: '2022-06-12'
-title: 'Software developer'
+title: 'Software Developer (part-time)'
 company: 'BCFort'
-location: 'Medellin, CO'
-range: 'May 2019 - October 2020'
+location: 'Medellín, CO'
+range: 'May 2019 - Oct 2020'
 url: 'https://www.bcfort.com/'
 ---
 
-- Developed backend systems using NodeJS, Express, and MongoDB, delivering robust and scalable solutions for various applications.
-- Deployed APIs on EC2 instances and managed S3 resources on AWS cloud computing platform, ensuring reliable and efficient service delivery.
-- Designed and developed unit tests, ensuring code quality, reliability, and maintainability throughout the development lifecycle.
-- Designed and developed load tests to assess system performance under various conditions, ensuring scalability and resilience.
-- Developed Telegram bots, enhancing communication and automation capabilities, and improving user experience.
-- Developed smart contracts using Solidity, facilitating secure and decentralized transactions on blockchain platforms.
-- Conducted data analysis to extract insights and inform decision-making processes, driving business growth and optimization.
+- Built Node.js/Express services for a document-notarization platform that stored files on IPFS and AWS S3 and anchored them to a blockchain, plus Python tools for ledger reconstruction and database sync.
+- Wrote Solidity smart contracts and Telegram bots.
+- Load-tested the blockchain-backed API of an asset-traceability product with Vegeta and Siege on GCP, found its safe write throughput (no failures at 5 tx/s) and documented bottlenecks such as peer sync.
+- Tested an e-voting API with pytest and reported defects, including credentials sent in URL query strings; most were fixed.

@@ -12,4 +12,4 @@ tech:
   - Numpy
 ---
 
-Library for automatic translation of comic book pages.
+OCR-based library for automatic translation of comic book pages (OpenCV, Tesseract, TensorFlow).

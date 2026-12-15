@@ -127,17 +127,17 @@ const About = () => {
 
   const skills = [
     'Python',
-    'Docker',
-    'Pyspark',
+    'Django / DRF',
     'FastAPI',
-    'Django',
     'Celery',
+    'AWS (Lambda, IoT Core, Fargate)',
+    'AWS CDK',
     'PostgreSQL',
-    'C/C++',
+    'DynamoDB',
+    'PySpark',
+    'GCP',
     'Node.js',
-    'Latex',
-    'Haskell',
-    'Dart',
+    'C/C++',
   ];
 
   return (
@@ -148,20 +148,23 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! My name is Luis Papiernik, and I enjoy solving problems using tech tools. My
-              interest in software development started when I, as a physics student, realized that
-              the academic does not train us to make maintenable and scalable solutions, so I began
-              to study in order to gain habilities in those fields.
+              Hello! My name is Luis Papiernik. I'm a physicist turned backend engineer. My interest
+              in software started during my physics degree, when I realized that academia doesn't
+              teach you to build maintainable, scalable solutions, so I set out to learn how.
             </p>
-
             <p>
-              Fast-forward to today, and I’ve had the opportunity to work with the right people,
-              which has allowed me to solve a wide range of problems related to process automation,
-              data science, signals processing, backend, cellular automatas, games development,
-              among others. My main focus will always be to solve problems using the scientific
-              method and available development techs.
+              Today I work on payments at{' '}
+              <a href="https://bold.co/" target="_blank" rel="noreferrer">
+                Bold
+              </a>
+              : card and QR payments, voids and reversals, refunds, and IoT payment terminals on AWS
+              serverless. Before that I spent 3.5 years working remotely for US companies, where I
+              was the top contributor to a Django SaaS and built its integrations with Greenhouse,
+              Lever, Ashby, iCIMS and Merge.
             </p>
-
+            <p>
+              I care about domain-driven design, data correctness and systems that fail gracefully.
+            </p>
             <p>Here are a few technologies I’ve been working with:</p>
           </div>
 
