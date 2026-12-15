@@ -73,7 +73,7 @@ const Hero = () => {
   );
   const five = (
     <a className="email-link" href="#about">
-      See more about me!
+      More about me
     </a>
   );
 

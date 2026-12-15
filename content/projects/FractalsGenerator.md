@@ -1,6 +1,6 @@
 ---
 date: '2018-01-04'
-title: 'Fractals Generators'
+title: 'Fractals Generator'
 github: 'https://github.com/Luispapiernik/Fractales'
 external: ''
 android: ''
@@ -10,7 +10,7 @@ tech:
   - Multiprocessing
   - PIL
 company: ''
-showInProjects: true
+showInProjects: false
 ---
 
-A solution that allows you to generate multiples fractals in an efficient way.
+A parallel fractal generator that uses multiprocessing to render multiple fractals efficiently.

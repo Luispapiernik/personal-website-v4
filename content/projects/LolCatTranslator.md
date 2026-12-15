@@ -12,4 +12,4 @@ company: ''
 showInProjects: false
 ---
 
-This is a translator from a given language to Lolspeak language.
+Translates text from a given language into LOLspeak.

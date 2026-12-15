@@ -11,7 +11,7 @@ tech:
   - Matplotlib
   - Pygame
 company: ''
-showInProjects: true
+showInProjects: false
 ---
 
-Library for simulation and visualization of any cellular automata.
+Library to simulate and visualize cellular automata.

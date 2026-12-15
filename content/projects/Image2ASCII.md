@@ -12,4 +12,4 @@ company: ''
 showInProjects: true
 ---
 
-Convert image to ascii easily and export to .txt or to an image format.
+Converts images to ASCII art and exports the result as a .txt file or an image.
