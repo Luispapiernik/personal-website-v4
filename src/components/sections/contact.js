@@ -60,8 +60,8 @@ const Contact = () => {
       <h2 className="title">Get In Touch</h2>
 
       <p>
-        I am currently looking for new opportunities. Whether you have a question or want to say hi,
-        I will try my best to get back to you!
+        I'm open to senior backend roles, fully remote. If you have a role, a project or just a
+        question, send me an email and I'll get back to you.
       </p>
 
       <a className="email-link" href={`mailto:${email}`}>

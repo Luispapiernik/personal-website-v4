@@ -13,4 +13,4 @@ company: ''
 showInProjects: true
 ---
 
-This is a clone of the game agar.io.
+A clone of the game agar.io built with Pygame.

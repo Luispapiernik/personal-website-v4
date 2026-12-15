@@ -1,6 +1,6 @@
 ---
-title: Fractals Generators
-description: A solution that allows you to generate multiples fractals in an efficient way.
+title: Fractals Generator
+description: How the parallel fractal generator renders the Mandelbrot set, Barnsley fern and Sierpinski carpet.
 date: 2022-06-14
 draft: false
 slug: /pensieve/fractals-generator
@@ -151,7 +151,7 @@ The complete set of options is given by
 usage: main.py [--help] [-o FILENAME] [-im IMAGE MODE] [--size WIDTH HEIGHT] [-w WIDTH] [-h HEIGHT] [-bc COLOR] [-c COLOR] [--show] [-v] [--version] [-x xi xf] [-y yi yf] [-m MAX_ITERATION]
                [-pn PALETTE_NAME] [-pnd COLOR [COLOR ...]] [-nw NODES_WEIGHTS [NODES_WEIGHTS ...]] [-i] [--barnsley] [--mandelbrot] [-er ESCAPE_RADIUS] [-s] [-p PROCESS_NUMBER] [--sierpinski]
 
-Generates multiples fractals
+Generates multiple fractals
 
 optional arguments:
   --help                show this help message and exit

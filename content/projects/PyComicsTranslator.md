@@ -1,7 +1,7 @@
 ---
 date: '2022-04-07'
 title: 'PyComicsTranslator'
-github: 'hhttps://github.com/Luispapiernik/Py-Comics-Translator'
+github: 'https://github.com/Luispapiernik/Py-Comics-Translator'
 external: ''
 android: ''
 ios: ''
@@ -11,7 +11,7 @@ tech:
   - TensorFlow
   - Numpy
 company: ''
-showInProjects: true
+showInProjects: false
 ---
 
-Library for automatic translation of comic book pages.
+OCR-based library for automatic translation of comic book pages.

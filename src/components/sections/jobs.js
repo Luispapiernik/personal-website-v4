@@ -10,6 +10,10 @@ import { usePrefersReducedMotion } from '@hooks';
 const StyledJobsSection = styled.section`
   max-width: 700px;
 
+  @media (max-width: 600px) {
+    --tab-width: 170px;
+  }
+
   .inner {
     display: flex;
 
@@ -86,7 +90,7 @@ const StyledTabButton = styled.button`
   }
   @media (max-width: 600px) {
     ${({ theme }) => theme.mixins.flexCenter};
-    min-width: 120px;
+    min-width: var(--tab-width);
     padding: 0 15px;
     border-left: 0;
     border-bottom: 2px solid var(--lightest-navy);
