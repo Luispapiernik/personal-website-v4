@@ -60,14 +60,14 @@ const Hero = () => {
 
   const one = <h1>Hi, my name is</h1>;
   const two = <h2 className="big-heading">Luis Papiernik.</h2>;
-  const three = <h3 className="big-heading">I solve problems for fun.</h3>;
+  const three = <h3 className="big-heading">I build reliable backend systems.</h3>;
   const four = (
     <>
       <p>
-        I am a physicist passionate about technology, with more than three years of experience as a
-        software developer and a solid formal background in math, physics, and programming. I'm
-        passionate about what I do, so I'm constantly improving my knowledge, and I consider myself
-        inquisitive, which is why I'm always learning new things.
+        I'm a Senior Backend Engineer working mostly in Python, currently on payments at Bold, a
+        Colombian fintech. I have 7+ years of experience building backend services, integrations and
+        data pipelines, and I bring a physicist's rigor to domain modelling, data consistency and
+        failure handling.
       </p>
     </>
   );
