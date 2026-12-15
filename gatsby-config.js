@@ -5,8 +5,8 @@ module.exports = {
     title: 'Luis Papiernik',
     description:
       'Luis Papiernik is a Senior Backend Engineer (Python) working on payments, integrations and reliable backend systems.',
-    siteUrl: 'https://luispapiernik.com', // No trailing slash allowed!
-    image: '/og.png', // Path to your image you placed in the 'static' folder
+    siteUrl: 'https://www.luispapiernik.com', // No trailing slash allowed!
+    image: '/og-v2.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@LPapiernik',
   },
   plugins: [
